@@ -1,0 +1,14 @@
+node_modules
+dist
+
+# Environment files
+.env
+.env.*
+*.env
+.envrc
+.direnv/
+
+# Keep example/template files tracked
+!.env.example
+!.env.sample
+!.env.template

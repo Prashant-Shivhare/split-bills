@@ -1,0 +1,6 @@
+{
+  "name": "split-bills-backend",
+  "type": "module",
+  "scripts": { "start": "node --env-file=.env server.js", "test": "node --test" },
+  "dependencies": { "express": "^5.1.0", "jsonwebtoken": "^9.0.2" }
+}
